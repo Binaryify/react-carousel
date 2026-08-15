@@ -1,3 +1,5 @@
+
+
 # React-carousel
 this is react-carousel component and it suport Responsive layout!(suport gesture operation!)
 
@@ -34,5 +36,5 @@ var slides = [{
     link:"https://zhuangtongfa.github.io/"
   }];
 
-ReactDOM.render( < Slider slides= {slides} time="2000"/ > , document.getElementById("app"));
+ReactDOM.render(<Slider slides={slides} time="2000" />, document.getElementById("app"));
 ```
